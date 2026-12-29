@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Exact Induced Saturation Number of the Poset Vhat (Lean 4)
 
 Standalone, zero-import, zero-Mathlib Lean 4.37.1 formalization proving the exact induced saturation number

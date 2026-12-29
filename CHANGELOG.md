@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29T15:29:31Z
+
+- Summary: Add Line-1 GitHub Sponsors link to `README.md`, add `.github/FUNDING.yml` (`github: [staccDOTsol]`), and refresh `SHA256SUMS.txt`. No proof, code, data, or `LICENSE` files modified.
+- Changed files: `README.md`, `.github/FUNDING.yml`, `CHANGELOG.md`, `SHA256SUMS.txt`.
+- Metric delta: none (documentation and repository funding metadata only).
+- Verification status: all proof/code/data SHA-256 checksums unchanged; `SHA256SUMS.txt` verified OK.
+
 ## 2026-12-29T14:32:00Z - Initial standalone proof of `sat*(n, Vhat) = n + 2`
 
 - **Summary:** Published standalone zero-import, zero-Mathlib Lean `4.37.1` proof establishing exact `sat*(n, Vhat) = n + 2` for all `n >= 2` (resolving the conjecture of Ivan and Jaffe, `arXiv:2610.06527v1`) and `sat*(n, V) >= n + 1` for all `n >= 1` (matching Ferrara et al. 2017, `arXiv:1701.03010`).
